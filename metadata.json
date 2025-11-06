@@ -1,0 +1,8 @@
+{
+  "name": "CallMate AI",
+  "description": "A helpful, multilingual video calling assistant built to enhance live human communication by providing real-time transcription, translation, summarization, and tone analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
